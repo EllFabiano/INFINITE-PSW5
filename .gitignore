@@ -1,0 +1,5 @@
+releases/
+*.zip
+*.exe
+*.yml
+stage/
